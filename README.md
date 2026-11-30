@@ -41,3 +41,19 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ---
 
 ### 🚀 Keep Learning. Keep Solving. Keep Growing.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
+## Hash Table
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
+<!---LeetCode Topics End-->
