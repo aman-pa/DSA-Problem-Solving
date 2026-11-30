@@ -48,6 +48,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [1882-process-tasks-using-servers](https://github.com/aman-pa/DSA/tree/master/1882-process-tasks-using-servers) |
 ## Hash Table
 |  |
 | ------- |
@@ -56,4 +57,8 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1882-process-tasks-using-servers](https://github.com/aman-pa/DSA/tree/master/1882-process-tasks-using-servers) |
 <!---LeetCode Topics End-->
