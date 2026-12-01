@@ -64,6 +64,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/aman-pa/DSA/tree/master/0007-reverse-integer) |
 | [1201-ugly-number-iii](https://github.com/aman-pa/DSA/tree/master/1201-ugly-number-iii) |
 ## Binary Search
 |  |
