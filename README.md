@@ -47,11 +47,13 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## Array
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1882-process-tasks-using-servers](https://github.com/aman-pa/DSA/tree/master/1882-process-tasks-using-servers) |
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
 ## Design
 |  |
@@ -94,4 +96,24 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aman-pa/DSA/tree/master/1201-ugly-number-iii) |
+## String
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
+## Sorting
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
