@@ -101,6 +101,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aman-pa/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aman-pa/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aman-pa/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
@@ -159,4 +160,12 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/aman-pa/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aman-pa/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aman-pa/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->
