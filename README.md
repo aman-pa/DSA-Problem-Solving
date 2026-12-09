@@ -47,6 +47,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/aman-pa/DSA/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1882-process-tasks-using-servers](https://github.com/aman-pa/DSA/tree/master/1882-process-tasks-using-servers) |
@@ -56,6 +57,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/aman-pa/DSA/tree/master/0001-two-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [2301-match-substring-after-replacement](https://github.com/aman-pa/DSA/tree/master/2301-match-substring-after-replacement) |
