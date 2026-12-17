@@ -59,6 +59,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | [2301-match-substring-after-replacement](https://github.com/aman-pa/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aman-pa/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/aman-pa/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/aman-pa/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -204,4 +205,8 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/aman-pa/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aman-pa/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/aman-pa/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
