@@ -85,6 +85,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/aman-pa/DSA/tree/master/0007-reverse-integer) |
+| [0319-bulb-switcher](https://github.com/aman-pa/DSA/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/aman-pa/DSA/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aman-pa/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
@@ -238,4 +239,8 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aman-pa/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/aman-pa/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
