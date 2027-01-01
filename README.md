@@ -48,6 +48,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aman-pa/DSA/tree/master/0001-two-sum) |
+| [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1882-process-tasks-using-servers](https://github.com/aman-pa/DSA/tree/master/1882-process-tasks-using-servers) |
@@ -91,6 +92,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/aman-pa/DSA/tree/master/0007-reverse-integer) |
+| [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/aman-pa/DSA/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/aman-pa/DSA/tree/master/0507-perfect-number) |
 | [0672-bulb-switcher-ii](https://github.com/aman-pa/DSA/tree/master/0672-bulb-switcher-ii) |
@@ -109,6 +111,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/aman-pa/DSA/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
@@ -248,6 +251,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/aman-pa/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Li Chao Tree
 |  |
@@ -279,4 +283,16 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/aman-pa/DSA/tree/master/0278-first-bad-version) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
