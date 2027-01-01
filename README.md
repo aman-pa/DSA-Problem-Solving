@@ -49,6 +49,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | ------- |
 | [0001-two-sum](https://github.com/aman-pa/DSA/tree/master/0001-two-sum) |
 | [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
+| [0875-koko-eating-bananas](https://github.com/aman-pa/DSA/tree/master/0875-koko-eating-bananas) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1882-process-tasks-using-servers](https://github.com/aman-pa/DSA/tree/master/1882-process-tasks-using-servers) |
@@ -103,6 +104,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/aman-pa/DSA/tree/master/0278-first-bad-version) |
+| [0875-koko-eating-bananas](https://github.com/aman-pa/DSA/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/aman-pa/DSA/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
