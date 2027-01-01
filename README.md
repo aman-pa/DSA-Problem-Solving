@@ -92,6 +92,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | ------- |
 | [0007-reverse-integer](https://github.com/aman-pa/DSA/tree/master/0007-reverse-integer) |
 | [0319-bulb-switcher](https://github.com/aman-pa/DSA/tree/master/0319-bulb-switcher) |
+| [0507-perfect-number](https://github.com/aman-pa/DSA/tree/master/0507-perfect-number) |
 | [0672-bulb-switcher-ii](https://github.com/aman-pa/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/aman-pa/DSA/tree/master/1201-ugly-number-iii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aman-pa/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
