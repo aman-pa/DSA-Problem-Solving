@@ -99,6 +99,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/aman-pa/DSA/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/aman-pa/DSA/tree/master/1201-ugly-number-iii) |
 ## Combinatorics
 |  |
@@ -273,4 +274,8 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aman-pa/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aman-pa/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
