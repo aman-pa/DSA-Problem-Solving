@@ -50,6 +50,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | [0001-two-sum](https://github.com/aman-pa/DSA/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/aman-pa/DSA/tree/master/0014-longest-common-prefix) |
 | [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
+| [0485-max-consecutive-ones](https://github.com/aman-pa/DSA/tree/master/0485-max-consecutive-ones) |
 | [0875-koko-eating-bananas](https://github.com/aman-pa/DSA/tree/master/0875-koko-eating-bananas) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
