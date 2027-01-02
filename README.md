@@ -48,6 +48,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aman-pa/DSA/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/aman-pa/DSA/tree/master/0014-longest-common-prefix) |
 | [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
 | [0875-koko-eating-bananas](https://github.com/aman-pa/DSA/tree/master/0875-koko-eating-bananas) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
@@ -135,6 +136,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/aman-pa/DSA/tree/master/0014-longest-common-prefix) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1796-second-largest-digit-in-a-string](https://github.com/aman-pa/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/aman-pa/DSA/tree/master/1844-replace-all-digits-with-characters) |
@@ -299,4 +301,8 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/aman-pa/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
