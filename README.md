@@ -51,6 +51,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | [0014-longest-common-prefix](https://github.com/aman-pa/DSA/tree/master/0014-longest-common-prefix) |
 | [0189-rotate-array](https://github.com/aman-pa/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
+| [0283-move-zeroes](https://github.com/aman-pa/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/aman-pa/DSA/tree/master/0485-max-consecutive-ones) |
 | [0875-koko-eating-bananas](https://github.com/aman-pa/DSA/tree/master/0875-koko-eating-bananas) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
@@ -210,6 +211,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/aman-pa/DSA/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/aman-pa/DSA/tree/master/0283-move-zeroes) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aman-pa/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aman-pa/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/aman-pa/DSA/tree/master/3983-subsequence-after-one-replacement) |
