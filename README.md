@@ -74,6 +74,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/aman-pa/DSA/tree/master/0001-two-sum) |
+| [0205-isomorphic-strings](https://github.com/aman-pa/DSA/tree/master/0205-isomorphic-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1796-second-largest-digit-in-a-string](https://github.com/aman-pa/DSA/tree/master/1796-second-largest-digit-in-a-string) |
@@ -137,6 +138,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aman-pa/DSA/tree/master/0014-longest-common-prefix) |
+| [0205-isomorphic-strings](https://github.com/aman-pa/DSA/tree/master/0205-isomorphic-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1796-second-largest-digit-in-a-string](https://github.com/aman-pa/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/aman-pa/DSA/tree/master/1844-replace-all-digits-with-characters) |
