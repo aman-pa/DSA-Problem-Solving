@@ -75,6 +75,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | ------- |
 | [0001-two-sum](https://github.com/aman-pa/DSA/tree/master/0001-two-sum) |
 | [0205-isomorphic-strings](https://github.com/aman-pa/DSA/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/aman-pa/DSA/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1796-second-largest-digit-in-a-string](https://github.com/aman-pa/DSA/tree/master/1796-second-largest-digit-in-a-string) |
@@ -139,6 +140,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aman-pa/DSA/tree/master/0014-longest-common-prefix) |
 | [0205-isomorphic-strings](https://github.com/aman-pa/DSA/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/aman-pa/DSA/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/aman-pa/DSA/tree/master/0796-rotate-string) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1796-second-largest-digit-in-a-string](https://github.com/aman-pa/DSA/tree/master/1796-second-largest-digit-in-a-string) |
@@ -176,6 +178,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/aman-pa/DSA/tree/master/0242-valid-anagram) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aman-pa/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aman-pa/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
