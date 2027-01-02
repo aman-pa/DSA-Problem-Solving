@@ -49,6 +49,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | ------- |
 | [0001-two-sum](https://github.com/aman-pa/DSA/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/aman-pa/DSA/tree/master/0014-longest-common-prefix) |
+| [0189-rotate-array](https://github.com/aman-pa/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/aman-pa/DSA/tree/master/0485-max-consecutive-ones) |
 | [0875-koko-eating-bananas](https://github.com/aman-pa/DSA/tree/master/0875-koko-eating-bananas) |
@@ -100,6 +101,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/aman-pa/DSA/tree/master/0007-reverse-integer) |
+| [0189-rotate-array](https://github.com/aman-pa/DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/aman-pa/DSA/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/aman-pa/DSA/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/aman-pa/DSA/tree/master/0507-perfect-number) |
@@ -207,6 +209,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/aman-pa/DSA/tree/master/0189-rotate-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aman-pa/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aman-pa/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/aman-pa/DSA/tree/master/3983-subsequence-after-one-replacement) |
