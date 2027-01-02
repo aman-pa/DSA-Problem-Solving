@@ -56,6 +56,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | [0875-koko-eating-bananas](https://github.com/aman-pa/DSA/tree/master/0875-koko-eating-bananas) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/aman-pa/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/aman-pa/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1882-process-tasks-using-servers](https://github.com/aman-pa/DSA/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aman-pa/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/aman-pa/DSA/tree/master/1992-find-all-groups-of-farmland) |
@@ -116,6 +117,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | [0278-first-bad-version](https://github.com/aman-pa/DSA/tree/master/0278-first-bad-version) |
 | [0875-koko-eating-bananas](https://github.com/aman-pa/DSA/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/aman-pa/DSA/tree/master/1201-ugly-number-iii) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/aman-pa/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Combinatorics
 |  |
 | ------- |
