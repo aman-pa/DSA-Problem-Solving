@@ -139,6 +139,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/aman-pa/DSA/tree/master/0014-longest-common-prefix) |
 | [0205-isomorphic-strings](https://github.com/aman-pa/DSA/tree/master/0205-isomorphic-strings) |
+| [0796-rotate-string](https://github.com/aman-pa/DSA/tree/master/0796-rotate-string) |
 | [1202-smallest-string-with-swaps](https://github.com/aman-pa/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1796-second-largest-digit-in-a-string](https://github.com/aman-pa/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/aman-pa/DSA/tree/master/1844-replace-all-digits-with-characters) |
@@ -250,6 +251,7 @@ This repository contains my solutions to various Data Structures and Algorithms 
 ## String Matching
 |  |
 | ------- |
+| [0796-rotate-string](https://github.com/aman-pa/DSA/tree/master/0796-rotate-string) |
 | [2301-match-substring-after-replacement](https://github.com/aman-pa/DSA/tree/master/2301-match-substring-after-replacement) |
 ## Matrix
 |  |
